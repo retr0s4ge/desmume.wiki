@@ -4,9 +4,9 @@ DeSmuME is a Nintendo DS emulator. http://desmume.org
 
 DeSmuME-Reloaded is a fork of DeSmuME by Jackobo Le Chocobo with added WiFi capability https://github.com/slawekwaga/DeSmuME-Reloaded
 
-This branch was for testing WiFi related changes from DeSmuME-Reloaded project merged with the original DeSmuME project code, and updated to recent code base (22/06/2018).
+This fork is for testing WiFi related changes from DeSmuME-Reloaded project merged with the original DeSmuME project code, and updated to latest code base.
 
-After successful testing, the changes were merged to master branch https://github.com/retr0s4ge/desmume/tree/master which is rebased upon current DeSmuME project master branch https://github.com/TASVideos/desmume/tree/master
+The master branch https://github.com/retr0s4ge/desmume/tree/master is rebased upon current DeSmuME project master branch https://github.com/TASVideos/desmume/tree/master
 
 ***
 
@@ -14,7 +14,7 @@ After successful testing, the changes were merged to master branch https://githu
 
 [![AppVeyor CI Build Status](https://ci.appveyor.com/api/projects/status/github/retr0s4ge/desmume?svg=true)](https://ci.appveyor.com/project/retr0s4ge/desmume)
 
-Compiled Excutables:
+Compiled Executables:
 https://ci.appveyor.com/project/retr0s4ge/desmume/build/artifacts
 
 ***
@@ -36,7 +36,7 @@ Required Firmware Files:
 3- Start desmume and open the Emulation Settings (Config>Emulation Settings), then
   
     1- Set the check boxes for the following:
-      Use exernal BIOS images, Use external firmware image, Load User Settings from file
+      Use external BIOS images, Use external firmware image, Load User Settings from file
   
     2- Browse for and select the ARM9 BIOS image, ARM7 BIOS image, Firmware image then click OK
 

@@ -1,6 +1,3 @@
-
-# Instructions for setting up WiFi and connecting to AltWFC:
-
 1- Search for, download the firmware files below (md5sum must match) and place them in "firmware" subdirectory
 
 Required Firmware Files:
